@@ -2,29 +2,28 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-01T04:41:33Z",
-  "expiresAt": "2026-12-01T07:41:33Z",
+  "checkedAt": "2026-12-01T06:35:24Z",
+  "expiresAt": "2026-12-01T09:35:24Z",
   "event": {
-    "id": "2125853628250599730",
-    "status": "execution_claim",
+    "id": "2127647342405054646",
+    "status": "future_commitment",
     "urls": [
-      "https://x.com/thsottiaux/status/2125784147889393806",
-      "https://x.com/thsottiaux/status/2125853628250599730"
+      "https://x.com/thsottiaux/status/2127647342405054646"
     ],
-    "publishedAt": "2026-11-26T07:26:16Z",
+    "publishedAt": "2026-12-01T06:13:50Z",
     "actualExecutionAt": null,
-    "resetType": "banked",
-    "scope": "Go、Plus、Pro、Business 各一次可留待使用的额度重置；Tibo 确认已上线，未核验个人到账，不是自动重置。"
+    "resetType": "unknown",
+    "scope": "Tibo 预告全球重置，未明确产品、档位或个人适用范围。"
   },
   "forecast": {
-    "windowStart": "2026-12-01T04:41:33Z",
-    "windowEnd": "2026-12-03T04:41:33Z",
+    "windowStart": "2026-12-01T06:35:24Z",
+    "windowEnd": "2026-12-03T06:35:24Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "已宣布上线的补偿重置包含 Pro；没有下一次个人 Pro/Codex 额外重置的承诺，未来 48 小时无法可靠量化。",
+    "reason": "按帖中 PST 的当地日期解读，计划在北京时间 12 月 2 日约 08:00；尚未执行，个人 Pro/Codex 适用性无法量化。",
     "limitations": [
-      "公开时间线可能不完整；未见公告不代表不会重置。",
-      "未检查个人账户，也不能据此判断个人额度到账。"
+      "原帖仅给出相对日期与近似时间，未确认绝对日期。",
+      "未明确是直接重置还是发放可留待使用的重置；未核验个人账户。"
     ]
   }
 }
