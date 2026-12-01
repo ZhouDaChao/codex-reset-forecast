@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-01T22:44:59Z",
+  "checkedAt": "2026-12-01T23:47:50Z",
   "expiresAt": "2026-12-02T00:00:00Z",
   "event": {
     "id": "2127647342405054646",
@@ -16,11 +16,11 @@
     "scope": "Tibo 预告全球重置，未明确产品、档位或个人适用范围。"
   },
   "forecast": {
-    "windowStart": "2026-12-01T22:44:59Z",
-    "windowEnd": "2026-12-03T22:44:59Z",
+    "windowStart": "2026-12-01T23:47:50Z",
+    "windowEnd": "2026-12-03T23:47:50Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "按帖中 PST 的当地日期解读，计划在北京时间 12 月 2 日约 08:00；尚未执行，个人 Pro/Codex 适用性无法量化。",
+    "reason": "按原帖的 PST 当地日期解读，计划在北京时间 12 月 2 日约 08:00；核验时尚未见执行确认，个人 Pro/Codex 适用性无法量化。",
     "limitations": [
       "原帖仅给出相对日期与近似时间，未确认绝对日期。",
       "未明确是直接重置还是发放可留待使用的重置；未核验个人账户。"
