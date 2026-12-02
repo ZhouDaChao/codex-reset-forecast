@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-02T02:07:39Z",
-  "expiresAt": "2026-12-02T05:07:39Z",
+  "checkedAt": "2026-12-02T03:22:08Z",
+  "expiresAt": "2026-12-02T06:22:08Z",
   "event": {
     "id": "2127647342405054646",
     "status": "unknown",
@@ -16,11 +16,11 @@
     "scope": "原帖预告全球重置，但尚未确认执行、方式或适用范围。"
   },
   "forecast": {
-    "windowStart": "2026-12-02T02:07:39Z",
-    "windowEnd": "2026-12-04T02:07:39Z",
+    "windowStart": "2026-12-02T03:22:08Z",
+    "windowEnd": "2026-12-04T03:22:08Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "按原帖 PST 当地日期解读，北京时间约 08:00 的预计时点已过；截至 10:07 未见 Tibo 确认执行、更正或取消。未来 48 小时个人适用性无法可靠量化。",
+    "reason": "按原帖 PST 当地日期解读，北京时间约 08:00 的预计时点已过；截至 11:22 未见 Tibo 确认执行、更正或取消。未来 48 小时个人适用性无法可靠量化。",
     "limitations": [
       "原帖只给出相对日期与近似时间，未明确绝对日期。",
       "未见执行确认不代表未执行；未核验个人账户。"
