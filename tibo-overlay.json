@@ -2,28 +2,28 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-01T23:47:50Z",
-  "expiresAt": "2026-12-02T00:00:00Z",
+  "checkedAt": "2026-12-02T00:48:37Z",
+  "expiresAt": "2026-12-02T03:48:37Z",
   "event": {
     "id": "2127647342405054646",
-    "status": "future_commitment",
+    "status": "unknown",
     "urls": [
       "https://x.com/thsottiaux/status/2127647342405054646"
     ],
     "publishedAt": "2026-12-01T06:13:50Z",
     "actualExecutionAt": null,
     "resetType": "unknown",
-    "scope": "Tibo 预告全球重置，未明确产品、档位或个人适用范围。"
+    "scope": "原帖预告全球重置，但尚未确认执行、方式或适用范围。"
   },
   "forecast": {
-    "windowStart": "2026-12-01T23:47:50Z",
-    "windowEnd": "2026-12-03T23:47:50Z",
+    "windowStart": "2026-12-02T00:48:37Z",
+    "windowEnd": "2026-12-04T00:48:37Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "按原帖的 PST 当地日期解读，计划在北京时间 12 月 2 日约 08:00；核验时尚未见执行确认，个人 Pro/Codex 适用性无法量化。",
+    "reason": "按原帖 PST 当地日期解读，北京时间约 08:00 的预计时点已过；截至 08:48 未见 Tibo 确认执行、更正或取消。未来 48 小时个人适用性无法可靠量化。",
     "limitations": [
-      "原帖仅给出相对日期与近似时间，未确认绝对日期。",
-      "未明确是直接重置还是发放可留待使用的重置；未核验个人账户。"
+      "原帖只给出相对日期与近似时间，未明确绝对日期。",
+      "未见执行确认不代表未执行；未核验个人账户。"
     ]
   }
 }
