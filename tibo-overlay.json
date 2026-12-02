@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-02T22:36:14.912Z",
-  "expiresAt": "2026-12-03T01:36:14.912Z",
+  "checkedAt": "2026-12-02T23:53:24.465Z",
+  "expiresAt": "2026-12-03T02:53:24.465Z",
   "event": {
     "id": "2127987172976529572",
     "status": "future_commitment",
@@ -16,8 +16,8 @@
     "scope": "Tibo 宣布上一轮全局重置完成，并预告下一轮；未明示下一轮覆盖范围、方式或个人适用性。"
   },
   "forecast": {
-    "windowStart": "2026-12-02T22:36:14.912Z",
-    "windowEnd": "2026-12-04T22:36:14.912Z",
+    "windowStart": "2026-12-02T23:53:24.465Z",
+    "windowEnd": "2026-12-04T23:53:24.465Z",
     "probabilityPercent": null,
     "calibrated": false,
     "reason": "Tibo 宣布上一轮已完成且生效较慢，并预告明天当天结束前再进行一轮；若沿用美西日历，预计北京时间 12 月 3 日 16:00 前。",
