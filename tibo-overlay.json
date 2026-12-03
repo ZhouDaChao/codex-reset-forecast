@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-03T07:08:47.427Z",
-  "expiresAt": "2026-12-03T08:00:00.000Z",
+  "checkedAt": "2026-12-03T08:22:04.839Z",
+  "expiresAt": "2026-12-03T11:22:04.839Z",
   "event": {
     "id": "2127987172976529572",
-    "status": "future_commitment",
+    "status": "unknown",
     "urls": [
       "https://x.com/thsottiaux/status/2127987172976529572"
     ],
@@ -16,14 +16,14 @@
     "scope": "Tibo 宣布上一轮全局重置完成，并预告下一轮；未明示下一轮覆盖范围、方式或个人适用性。"
   },
   "forecast": {
-    "windowStart": "2026-12-03T07:08:47.427Z",
-    "windowEnd": "2026-12-05T07:08:47.427Z",
+    "windowStart": "2026-12-03T08:22:04.839Z",
+    "windowEnd": "2026-12-05T08:22:04.839Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "Tibo 宣布上一轮已完成且生效较慢，并预告明天当天结束前再进行一轮；若沿用美西日历，预计北京时间 12 月 3 日 16:00 前。",
+    "reason": "按前文美西日历推算的北京时间 12 月 3 日 16:00 已过；Tibo 原帖及回复尚未确认第二轮重置完成、推迟或取消。",
     "limitations": [
-      "新帖未明确时区或具体时间，截止是按美西当地日期推算。",
-      "未确认下一轮的方式或个人适用性；上一轮完成声明不是个人到账证据。"
+      "16:00 是时区推算，不是 Tibo 公布的具体时点。",
+      "第二轮重置方式、覆盖范围和个人额度是否到账均未确认。"
     ]
   }
 }
