@@ -2,27 +2,29 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-12T03:29:13.871Z",
-  "expiresAt": "2026-12-12T04:00:00.000Z",
+  "checkedAt": "2026-12-12T04:29:09.514Z",
+  "expiresAt": "2026-12-12T07:29:09.514Z",
   "event": {
     "id": "2131494304573215049",
-    "status": "future_commitment",
+    "status": "execution_claim",
     "urls": [
+      "https://x.com/thsottiaux/status/2131602423676641488",
       "https://x.com/thsottiaux/status/2131494304573215049"
     ],
     "publishedAt": "2026-12-11T21:00:18.116Z",
     "actualExecutionAt": null,
     "resetType": "unknown",
-    "scope": "Tibo 明确预告 12 月 11 日晚 8 点 PST 前重置；范围和方式未说明。"
+    "scope": "Tibo 于北京时间 12 月 12 日 12:09 发帖确认本轮重置完成；实际执行时间、覆盖范围和方式未说明。"
   },
   "forecast": {
-    "windowStart": "2026-12-12T03:29:13.871Z",
-    "windowEnd": "2026-12-14T03:29:13.871Z",
+    "windowStart": "2026-12-12T04:29:09.514Z",
+    "windowEnd": "2026-12-14T04:29:09.514Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "Tibo 预告北京时间 12 月 12 日 12:00 前重置；承诺尚未验证执行，不给无依据的概率。",
+    "reason": "本轮已获完成通报，未见下一轮重置承诺，不给无依据的概率。",
     "limitations": [
-      "尚未确认实际执行、覆盖范围、重置方式或个人到账。"
+      "发帖时间不等于实际执行时间。",
+      "重置范围、方式及个人到账未验证。"
     ]
   }
 }
