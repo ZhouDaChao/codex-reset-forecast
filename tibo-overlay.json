@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-12T02:29:09.154Z",
+  "checkedAt": "2026-12-12T03:29:13.871Z",
   "expiresAt": "2026-12-12T04:00:00.000Z",
   "event": {
     "id": "2131494304573215049",
@@ -16,8 +16,8 @@
     "scope": "Tibo 明确预告 12 月 11 日晚 8 点 PST 前重置；范围和方式未说明。"
   },
   "forecast": {
-    "windowStart": "2026-12-12T02:29:09.154Z",
-    "windowEnd": "2026-12-14T02:29:09.154Z",
+    "windowStart": "2026-12-12T03:29:13.871Z",
+    "windowEnd": "2026-12-14T03:29:13.871Z",
     "probabilityPercent": null,
     "calibrated": false,
     "reason": "Tibo 预告北京时间 12 月 12 日 12:00 前重置；承诺尚未验证执行，不给无依据的概率。",
