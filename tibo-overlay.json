@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-13T16:29:28.459Z",
-  "expiresAt": "2026-12-13T19:29:28.459Z",
+  "checkedAt": "2026-12-13T17:29:37.107Z",
+  "expiresAt": "2026-12-13T20:29:37.107Z",
   "event": {
     "id": "2131494304573215049",
     "status": "execution_claim",
@@ -17,8 +17,8 @@
     "scope": "Tibo 于北京时间 12 月 12 日 12:09 发帖确认本轮重置完成；实际执行时间、覆盖范围和方式未说明。"
   },
   "forecast": {
-    "windowStart": "2026-12-13T16:29:28.459Z",
-    "windowEnd": "2026-12-15T16:29:28.459Z",
+    "windowStart": "2026-12-13T17:29:37.107Z",
+    "windowEnd": "2026-12-15T17:29:37.107Z",
     "probabilityPercent": null,
     "calibrated": false,
     "reason": "本轮已获完成通报，未见下一轮重置承诺，不给无依据的概率。",
