@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-19T11:29:12.696Z",
-  "expiresAt": "2026-12-19T14:29:12.696Z",
+  "checkedAt": "2026-12-19T12:29:16.170Z",
+  "expiresAt": "2026-12-19T15:29:16.170Z",
   "event": {
     "id": "2134162240869916889",
     "status": "future_commitment",
@@ -16,8 +16,8 @@
     "scope": "Tibo 预告重置将于美西时间 12 月 19 日 16:00 前落地，即北京时间 12 月 20 日 08:00 前；覆盖账户、额度类型及具体执行时间未说明。"
   },
   "forecast": {
-    "windowStart": "2026-12-19T11:29:12.696Z",
-    "windowEnd": "2026-12-21T11:29:12.696Z",
+    "windowStart": "2026-12-19T12:29:16.170Z",
+    "windowEnd": "2026-12-21T12:29:16.170Z",
     "probabilityPercent": null,
     "calibrated": false,
     "reason": "Tibo 已给出公开重置预告和截止时间，但不推算到账概率。",
