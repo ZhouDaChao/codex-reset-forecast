@@ -2,29 +2,28 @@
   "schemaVersion": 2,
   "publisher": "dot-public-tibo-review",
   "source": "https://x.com/thsottiaux",
-  "checkedAt": "2026-12-19T05:29:12.132Z",
-  "expiresAt": "2026-12-19T08:29:12.132Z",
+  "checkedAt": "2026-12-19T06:29:15.876Z",
+  "expiresAt": "2026-12-19T09:29:15.876Z",
   "event": {
-    "id": "2131494304573215049",
-    "status": "execution_claim",
+    "id": "2134162240869916889",
+    "status": "future_commitment",
     "urls": [
-      "https://x.com/thsottiaux/status/2131602423676641488",
-      "https://x.com/thsottiaux/status/2131494304573215049"
+      "https://x.com/thsottiaux/status/2134162240869916889"
     ],
-    "publishedAt": "2026-12-11T21:00:18.116Z",
+    "publishedAt": "2026-12-19T05:41:43.697Z",
     "actualExecutionAt": null,
     "resetType": "unknown",
-    "scope": "Tibo 于北京时间 12 月 12 日 12:09 发帖确认本轮重置完成；实际执行时间、覆盖范围和方式未说明。"
+    "scope": "Tibo 预告重置将于美西时间 12 月 19 日 16:00 前落地，即北京时间 12 月 20 日 08:00 前；覆盖账户、额度类型及具体执行时间未说明。"
   },
   "forecast": {
-    "windowStart": "2026-12-19T05:29:12.132Z",
-    "windowEnd": "2026-12-21T05:29:12.132Z",
+    "windowStart": "2026-12-19T06:29:15.876Z",
+    "windowEnd": "2026-12-21T06:29:15.876Z",
     "probabilityPercent": null,
     "calibrated": false,
-    "reason": "本轮已获完成通报，未见下一轮重置承诺，不给无依据的概率。",
+    "reason": "Tibo 已给出公开重置预告和截止时间，但不推算到账概率。",
     "limitations": [
-      "发帖时间不等于实际执行时间。",
-      "重置范围、方式及个人到账未验证。"
+      "截止时间不是固定刷新点。",
+      "覆盖范围、方式及个人到账未验证。"
     ]
   }
 }
